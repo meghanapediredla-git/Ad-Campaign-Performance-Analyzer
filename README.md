@@ -22,3 +22,7 @@ Built to simulate analytical automation workflows used in Product Support and Ad
 1. Install dependencies  
    ```bash
    pip install pandas matplotlib
+
+   Update Log: Added missing data check and improved CTR visualization.
+
+
