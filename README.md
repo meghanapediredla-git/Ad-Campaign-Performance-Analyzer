@@ -24,5 +24,7 @@ Built to simulate analytical automation workflows used in Product Support and Ad
    pip install pandas matplotlib
 
    Update Log: Added missing data check and improved CTR visualization.
+   Update Log: Fixed minor bug in conversion rate calculation.
+
 
 
