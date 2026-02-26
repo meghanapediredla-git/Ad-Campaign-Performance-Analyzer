@@ -41,5 +41,9 @@ plt.savefig("ctr_visualization.png")
 plt.close()
 print("CTR visualization saved as ctr_visualization.png")
 
+# TODO: Include campaign cost-per-click analysis in next version
+
+
+
 
 
